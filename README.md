@@ -1,5 +1,5 @@
 # Hola a todos👋
-<img width="480" height="277" alt="AustinPowersDoctorEvilGIF" src="https://github.com/user-attachments/assets/e29fafe2-deed-451d-abaf-35b35ca37efb" />
+<img width="12000" height="2500" alt="AustinPowersDoctorEvilGIF" src="https://github.com/user-attachments/assets/e29fafe2-deed-451d-abaf-35b35ca37efb" />
 
 Bienvenido a mi repositorio. Aquí encontrarás proyectos enfocados en empresas de distribución, automatización de procesos y manejo de datos. 
 
