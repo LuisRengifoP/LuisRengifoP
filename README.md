@@ -1,6 +1,6 @@
-<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/b2987d1d-f8fa-4495-bdae-1fe7dc829ebc" /># Hola a todos👋
-
-Bienvenido a mi repositorio. Aquí encontrarás proyectos enfocados en empresas de distribución, automatización de procesos y manejo de datos. 🚀
+# Hola a todos👋
+<img width="480" height="277" alt="AustinPowersDoctorEvilGIF" src="https://github.com/user-attachments/assets/e29fafe2-deed-451d-abaf-35b35ca37efb" />
+Bienvenido a mi repositorio. Aquí encontrarás proyectos enfocados en empresas de distribución, automatización de procesos y manejo de datos. 
 
 <!--
 **LuisRengifoP/LuisRengifoP** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
