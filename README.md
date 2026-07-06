@@ -1,4 +1,4 @@
-# Hello a todos👋
+<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/b2987d1d-f8fa-4495-bdae-1fe7dc829ebc" /># Hola a todos👋
 
 Bienvenido a mi repositorio. Aquí encontrarás proyectos enfocados en empresas de distribución, automatización de procesos y manejo de datos. 🚀
 
