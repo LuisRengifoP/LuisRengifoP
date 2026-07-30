@@ -1,254 +1,107 @@
 <div align="center">
 
-# 👋 ¡Hola! Soy Luis Fernando Rengifo Palacios
+# 🚀 ¡Hola! Soy Luis Fernando Rengifo Palacios 👋
 
-### 💻 Ingeniero de Sistemas | Full Stack Developer | Data Analyst | BI & AI Enthusiast
+### **Ingeniero de Sistemas** | **Desarrollador Full Stack** | **Analista de Datos & Especialista en BI / IA**
 
-<p>
-Apasionado por transformar datos en soluciones tecnológicas que generen impacto.
-Desarrollo aplicaciones web, automatizo procesos, construyo dashboards y diseño herramientas inteligentes para optimizar la toma de decisiones.
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/luisrengifo)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:nandorengifo07@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/luis_rengifo2)
+
+📍 *Envigado, Antioquia, Colombia*
 
 ---
 
-### 🌎 Ubicación
-📍 Envigado, Antioquia - Colombia
-
-### 📫 Contacto
-📧 nandorengifo07@gmail.com
-
-### 🌐 Redes
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luis%20Rengifo-blue?style=for-the-badge&logo=linkedin)]([https://linkedin.com/in/luisrengifo](https://www.linkedin.com/in/luis-fernando-rengifo-palacios-b2a5bb1b9/))
-
-[![GitHub](https://img.shields.io/badge/GitHub-LuisRengifoP-black?style=for-the-badge&logo=github)](https://github.com/LuisRengifoP)
-
+> *"Me apasiona transformar ideas y datos en soluciones tecnológicas de alto impacto que generen valor y optimicen la toma de decisiones estratégicas."*
 
 </div>
 
 ---
 
-# 🚀 Sobre mí
+### ⚡ Sobre Mí
 
-Soy Ingeniero de Sistemas con experiencia en:
-
-- 📊 Business Intelligence
-- 📈 Análisis de Datos
-- 💻 Desarrollo Web Full Stack
-- 🤖 Automatización de Procesos
-- 🧠 Inteligencia Artificial aplicada
-- 🗄️ Diseño y administración de bases de datos
-
-Me apasiona crear soluciones que permitan ahorrar tiempo, optimizar procesos y convertir datos en información útil para la toma de decisiones.
-
-Actualmente enfoco mi desarrollo profesional en:
-
-- Inteligencia Artificial
-- Ciencia de Datos
-- Business Intelligence
-- Desarrollo de aplicaciones web modernas
-- Automatización empresarial
+- 🎓 **Ingeniero de Sistemas** graduado de la *Institución Universitaria de Envigado*.
+- 💻 **Desarrollador Full Stack** con experiencia en la construcción de aplicaciones web escalables y modernas.
+- 📊 **Especialista en BI & Analítica**: Transformación de datos, creación de pipelines ETL y tableros interactivos para toma de decisiones.
+- 🤖 **Integración de IA**: Implementación de APIs y asistentes basados en Inteligencia Artificial (OpenAI, Claude, Gemini).
 
 ---
 
-# 🛠 Tecnologías
+### 🛠️ Tecnologías y Herramientas
 
-## Lenguajes
+#### **Frontend**
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
+#### **Backend & Lenguajes**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+#### **Bases de Datos & Cloud**
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-blue?style=for-the-badge&logo=typescript)
+#### **BI, Analítica & Herramientas**
+![Power BI](https://img.shields.io/badge/Power_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black)
+![Metabase](https://img.shields.io/badge/Metabase-509EE3?style=for-the-badge&logo=metabase&logoColor=white)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=for-the-badge&logo=R&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
-
-![SQL](https://img.shields.io/badge/SQL-orange?style=for-the-badge)
-
----
-
-## Frontend
-
-- React
-- Next.js
-- HTML5
-- CSS3
-- Tailwind CSS
-
----
-
-## Backend
-
-- Node.js
-- Laravel
-- Flask
-- APIs REST
-
----
-
-## Bases de Datos
-
-- MySQL
-- PostgreSQL
-- SQL Server
-- MongoDB
+#### **IA Generativa & Productividad**
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_AI-D97706?style=for-the-badge&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Google_Gemini-8E7CC3?style=for-the-badge&logo=google&logoColor=white)
 
 ---
 
-## Business Intelligence
+### 🌟 Proyectos Destacados
 
-- Power BI
-- Metabase
-- Tableau
-- Power Query
-- DAX
-
----
-
-## Herramientas
-
-- Git
-- GitHub
-- Docker
-- Firebase
-- AWS
-- Postman
-- VS Code
-- RStudio
+| Proyecto | Descripción | Tecnologías Clave |
+| :--- | :--- | :--- |
+| **📱 BGCApps** | Sistema inteligente de geolocalización para la administración y visualización de activos en campo. | `React` `Node.js` `Firebase` `Google Maps API` |
+| **⚙️ ETL Inventarios** | Pipeline ETL automatizado para procesamiento, transformación e integración de inventarios en base de datos SQL. | `Python` `Pandas` `MySQL` `ETL` |
+| **📊 Dashboard Metabase** | Dashboards interactivos y Scorecards con KPIs dinámicos para el análisis estratégico de negocio. | `Metabase` `SQL` `Analytics` |
 
 ---
 
-# 📌 Proyectos Destacados
+### 📜 Certificaciones Destacadas
 
-## 📊 Dashboards Empresariales
-
-Desarrollo de dashboards interactivos para el análisis de indicadores clave de negocio utilizando:
-
-- Power BI
-- Metabase
-- SQL
-- ETL
+- 🎓 **Inteligencia Artificial y Productividad** — *Google / Santander Open Academy* (Ago 2024)[cite: 1]
+- 📊 **Microsoft Power BI Data Analyst Associate** — *Universidad de Envigado* (Mayo 2024)[cite: 1]
+- 🔬 **Introducción a la Ciencia de Datos** — *IE University / Santander Open Academy* (Ago 2024)[cite: 1]
 
 ---
 
-## 🔄 Sistema ETL de Inventarios
+### 📈 Estadísticas de GitHub
 
-Sistema desarrollado para automatizar la transformación de inventarios provenientes de múltiples sucursales.
+<div align="center">
 
-Características:
+<img src="https://github-readme-stats.vercel.app/api?username=LuisRengifoP&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estadísticas de GitHub" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisRengifoP&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" width="48%" />
 
-- Limpieza de datos
-- Normalización
-- Homologación
-- Automatización del proceso
-- Integración con múltiples formatos Excel
-
-Tecnologías:
-
-Python • Pandas • MySQL
-
----
-
-## 🗺️ BGC-Appsy
-
-Sistema inteligente para georreferenciación y administración de activos en campo.
-
-Tecnologías:
-
-- React
-- Node.js
-- Firebase
-- Google Maps API
-
-Funciones:
-
-- Visualización geográfica
-- Gestión de activos
-- Geocodificación
-- Optimización de rutas
-- Administración de información
-
----
-
-# 💼 Experiencia Profesional
-
-### Emtelco
-**Practicante de Licenciamiento y Gestión**
-
-- Documentación de procesos
-- Gestión de requerimientos
-- Análisis de información
-- Optimización de procesos internos
-
----
-
-### DANE
-
-**Censista - Censo Económico Nacional Urbano**
-
-- Recolección de información
-- Validación de datos
-- Trabajo de campo
-- Control de calidad
-
----
-
-### Emtelco
-
-**Asesor de Fidelización Tigo Hogar**
-
-- Retención de clientes
-- Resolución de casos
-- Cumplimiento de indicadores
-- Atención al cliente
-
----
-
-# 📚 Certificaciones
-
-🏅 Microsoft Power BI Data Analyst Associate
-
-🏅 Introducción a la Ciencia de Datos
-IE University
-
-🏅 Inteligencia Artificial y Productividad
-Google
-
----
-
-# 🌱 Actualmente aprendiendo
-
-- Inteligencia Artificial
-- Machine Learning
-- Arquitecturas RAG
-- Agentes IA
-- Automatización empresarial
-- Cloud Computing
-
----
-
-# 📈 Estadísticas
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=LuisRengifoP&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LuisRengifoP&layout=compact&theme=tokyonight"/>
-
-</p>
-
----
-
-# 🎯 Objetivo Profesional
-
-Mi objetivo es participar en proyectos donde pueda combinar el desarrollo de software, el análisis de datos y la inteligencia artificial para crear soluciones innovadoras que generen valor a las organizaciones.
+</div>
 
 ---
 
 <div align="center">
 
-### ⭐ Gracias por visitar mi perfil
-
-*"Los datos cuentan historias; mi trabajo es convertirlas en soluciones tecnológicas."*
+💬 *¿Te interesa colaborar en un proyecto o charlar sobre desarrollo web o datos? ¡Escríbeme!*  
+⭐ *¡Gracias por visitar mi perfil!*
 
 </div>
