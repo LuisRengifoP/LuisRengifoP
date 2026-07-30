@@ -19,9 +19,10 @@ Desarrollo aplicaciones web, automatizo procesos, construyo dashboards y diseño
 
 ### 🌐 Redes
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luis%20Rengifo-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/luisrengifo)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Luis%20Rengifo-blue?style=for-the-badge&logo=linkedin)]([https://linkedin.com/in/luisrengifo](https://www.linkedin.com/in/luis-fernando-rengifo-palacios-b2a5bb1b9/))
 
 [![GitHub](https://img.shields.io/badge/GitHub-LuisRengifoP-black?style=for-the-badge&logo=github)](https://github.com/LuisRengifoP)
+
 
 </div>
 
