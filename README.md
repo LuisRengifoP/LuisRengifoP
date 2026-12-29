@@ -4,7 +4,7 @@
 
 **Ingeniero de Sistemas** · **Desarrollador Full Stack** · **Analista de Datos y Especialista en BI / IA**
 
-<img src="./assets/icons/map-pin.svg" width="18" height="18" align="absmiddle" alt=""> Envigado, Antioquia, Colombia
+<img src="https://api.iconify.design/lucide/map-pin.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> Envigado, Antioquia, Colombia
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square)](https://www.linkedin.com/in/luis-fernando-rengifo-palacios-b2a5bb1b9/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:nandorengifo07@gmail.com)
@@ -14,22 +14,22 @@
 
 </div>
 
-## <img src="./assets/icons/user.svg" width="24" height="24" align="absmiddle" alt=""> Sobre mí
+## <img src="https://api.iconify.design/lucide/user.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt=""> Sobre mí
 
-- <img src="./assets/icons/graduation-cap.svg" width="18" height="18" align="absmiddle" alt=""> **Ingeniero de Sistemas** graduado de la *Institución Universitaria de Envigado*.
-- <img src="./assets/icons/code.svg" width="18" height="18" align="absmiddle" alt=""> **Desarrollador Full Stack** con experiencia en la construcción de aplicaciones web escalables y modernas.
-- <img src="./assets/icons/chart-column.svg" width="18" height="18" align="absmiddle" alt=""> **Especialista en BI y analítica**: transformación de datos, creación de pipelines ETL y tableros interactivos para la toma de decisiones.
-- <img src="./assets/icons/bot.svg" width="18" height="18" align="absmiddle" alt=""> **Integración de IA**: implementación de APIs y asistentes basados en inteligencia artificial (OpenAI, Claude, Gemini).
+- <img src="https://api.iconify.design/lucide/graduation-cap.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> **Ingeniero de Sistemas** graduado de la *Institución Universitaria de Envigado*.
+- <img src="https://api.iconify.design/lucide/code.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> **Desarrollador Full Stack** con experiencia en la construcción de aplicaciones web escalables y modernas.
+- <img src="https://api.iconify.design/lucide/chart-column.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> **Especialista en BI y analítica**: transformación de datos, creación de pipelines ETL y tableros interactivos para la toma de decisiones.
+- <img src="https://api.iconify.design/lucide/bot.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> **Integración de IA**: implementación de APIs y asistentes basados en inteligencia artificial (OpenAI, Claude, Gemini).
 
-## <img src="./assets/icons/star.svg" width="24" height="24" align="absmiddle" alt=""> Proyectos destacados
+## <img src="https://api.iconify.design/lucide/star.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt=""> Proyectos destacados
 
 | Proyecto | Descripción | Tecnologías clave |
 | :--- | :--- | :--- |
-| <img src="./assets/icons/smartphone.svg" width="18" height="18" align="absmiddle" alt=""> **BGCApps** | Sistema inteligente de geolocalización para la administración y visualización de activos en campo. | `React` `Node.js` `Firebase` `Google Maps API` |
-| <img src="./assets/icons/cog.svg" width="18" height="18" align="absmiddle" alt=""> **ETL Inventarios** | Pipeline ETL automatizado para procesamiento, transformación e integración de inventarios en base de datos SQL. | `Python` `Pandas` `MySQL` `ETL` |
-| <img src="./assets/icons/layout-dashboard.svg" width="18" height="18" align="absmiddle" alt=""> **Dashboard Metabase** | Dashboards interactivos y scorecards con KPIs dinámicos para el análisis estratégico de negocio. | `Metabase` `SQL` `Analytics` |
+| <img src="https://api.iconify.design/lucide/smartphone.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> **BGCApps** | Sistema inteligente de geolocalización para la administración y visualización de activos en campo. | `React` `Node.js` `Firebase` `Google Maps API` |
+| <img src="https://api.iconify.design/lucide/cog.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> **ETL Inventarios** | Pipeline ETL automatizado para procesamiento, transformación e integración de inventarios en base de datos SQL. | `Python` `Pandas` `MySQL` `ETL` |
+| <img src="https://api.iconify.design/lucide/layout-dashboard.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> **Dashboard Metabase** | Dashboards interactivos y scorecards con KPIs dinámicos para el análisis estratégico de negocio. | `Metabase` `SQL` `Analytics` |
 
-## <img src="./assets/icons/layers.svg" width="24" height="24" align="absmiddle" alt=""> Tecnologías y herramientas
+## <img src="https://api.iconify.design/lucide/layers.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt=""> Tecnologías y herramientas
 
 | Área | Tecnologías |
 | :--- | :--- |
@@ -40,19 +40,19 @@
 | **Herramientas** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) |
 | **IA generativa** | ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-D97706?style=flat-square&logo=claude&logoColor=white) ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E7CC3?style=flat-square&logo=googlegemini&logoColor=white) |
 
-## <img src="./assets/icons/award.svg" width="24" height="24" align="absmiddle" alt=""> Certificaciones
+## <img src="https://api.iconify.design/lucide/award.svg?color=%232F81F7" width="24" height="24" align="absmiddle" alt=""> Certificaciones
 
 | Certificación | Entidad | Fecha |
 | :--- | :--- | :--- |
-| <img src="./assets/icons/brain.svg" width="18" height="18" align="absmiddle" alt=""> **Inteligencia Artificial y Productividad** | Google / Santander Open Academy | Ago 2024 |
-| <img src="./assets/icons/microscope.svg" width="18" height="18" align="absmiddle" alt=""> **Introducción a la Ciencia de Datos** | IE University / Santander Open Academy | Ago 2024 |
-| <img src="./assets/icons/chart-column.svg" width="18" height="18" align="absmiddle" alt=""> **Microsoft Power BI Data Analyst Associate** | Universidad de Envigado | May 2024 |
+| <img src="https://api.iconify.design/lucide/brain.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> **Inteligencia Artificial y Productividad** | Google / Santander Open Academy | Ago 2024 |
+| <img src="https://api.iconify.design/lucide/microscope.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> **Introducción a la Ciencia de Datos** | IE University / Santander Open Academy | Ago 2024 |
+| <img src="https://api.iconify.design/lucide/chart-column.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> **Microsoft Power BI Data Analyst Associate** | Universidad de Envigado | May 2024 |
 
 ---
 
 <div align="center">
 
-<img src="./assets/icons/message-circle.svg" width="18" height="18" align="absmiddle" alt=""> ¿Te interesa colaborar en un proyecto o charlar sobre desarrollo web o datos? [Escríbeme](mailto:nandorengifo07@gmail.com).
+<img src="https://api.iconify.design/lucide/message-circle.svg?color=%232F81F7" width="18" height="18" align="absmiddle" alt=""> ¿Te interesa colaborar en un proyecto o charlar sobre desarrollo web o datos? [Escríbeme](mailto:nandorengifo07@gmail.com).
 
 Gracias por visitar mi perfil.
 
